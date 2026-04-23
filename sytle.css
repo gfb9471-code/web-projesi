@@ -1,0 +1,498 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    list-style: none;
+}
+header{
+    background: url(bg.png);
+    width: 100%;
+    min-height: 100vh;
+    background-size: cover;
+    color: white
+}
+nav{
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav .logo{
+    width: 100px;
+}
+nav .logo img{
+    width: 100%;
+}
+nav ul{
+    display: flex;
+}
+nav ul li{
+    padding: 12px 24px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-radius: 5px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+nav ul li:hover{
+    background: #b16a14;
+}
+.icons{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.icons i{
+    font-size: 24px;
+}
+main{
+    display: flex;
+    padding: 0 5%;
+    align-items: center;
+    justify-content: space-between;
+}
+.left-section{
+    width: 50%;
+}
+.left-section h1{
+    font-size: 55px;
+    font-weight: 800;
+    color: #db9122;
+}
+.left-section p{
+    font-size: 17px;
+    line-height: 24px;
+    padding: 20px 0;
+}
+button{
+    padding: 12px 35px;
+    background: #804e11;
+    color: #edeae3;
+    font-weight: 600;
+    cursor: pointer;
+    font-style: 17px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+button:hover{
+    background: #a1835c;
+}
+.right-section{
+    width: 50%;
+}
+.right-section img{
+    width: 100%;
+    height: 420px;
+    object-fit: contain;
+}
+.menuIcon{
+    display: none !important;
+}
+.closeIcon{
+    display: none !important;
+}
+@media (max-width: 780px) {
+    nav ul{
+        position: fixed;
+        flex-direction: column;
+        top: 0;
+        right: -200px;
+        bottom: 0;
+        background: #edeae3;
+        color: black;
+        padding: 20px;
+        width: 200px;
+        gap: 10px;
+        align-items: start;
+        padding-top: 60px;
+        transition: right 0.3s ease;
+    }
+    nav ul li{
+        display: block;
+        padding: 0;
+        padding-block: 5px;
+    }
+    nav ul li:hover{
+        background: transparent;
+        color: #bc9667;
+    }
+    .menuIcon{
+        display: block !important;
+    }
+    .closeIcon{
+        display: block !important;
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        font-size: 24px;
+        cursor: pointer;
+    }
+
+    main{
+        flex-direction: column-reverse;
+    }
+
+    .left-section,.right-section{
+        width: 100%;
+    }
+
+    .left-section{
+        padding-bottom: 40px;
+    }
+
+    .left-section h1{
+        font-size: 40px;
+    }
+
+    .left-section p{
+        font-size: 15px;
+    }
+
+    .right-section img{
+        height: 250px;
+    }
+}
+.cf{
+    text-decoration: none;
+    color: white;
+}
+.about{
+    width: 85%;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(17rem, auto));
+    align-items: center;
+    gap: 1.5rem;
+    margin-left: 15%
+}
+.about-img img{
+    border-radius: 30px;;
+}
+.about-text h2{
+    font-size: 30px;
+    text-transform: uppercase;
+}
+.about-text p{
+    font-size: 13px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    width: 55%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.urunler {
+    padding: 80px 5%; 
+    background: #fdfaf5;
+    text-align: center;
+}
+.urunbaslik h2 {
+    font-size: 2.5rem;
+    color: #804e11;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+.urunlercontainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.box {
+    background: white;
+    padding: 25px;
+    border-radius: 20px; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(128, 78, 17, 0.2);
+}
+.box img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+.box h3 {
+    color: #444;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+.urunparasi {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+.urunparasi span {
+    font-weight: 800;
+    color: #b16a14;
+    font-size: 1.2rem;
+}
+.urunparasi a {
+    text-decoration: none;
+    background: #804e11;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.urunparasi a:hover {
+    background: #4e2f0a;
+    transform: scale(1.05);
+}
+.musterilerimiz{
+    text-decoration: none;
+    color: white;
+}
+.musteri {
+    padding: 80px 5%;
+    background: #fdfaf5;
+    text-align: center;
+}
+.musteri-title h2 {
+    font-size: 2.5rem;
+    color: #804e11;
+    margin-bottom: 50px;
+    font-weight: 800;
+}
+.musteri-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: stretch;
+}
+.musteri-container .box {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    transition: 0.3s;
+}
+.musteri-container .box:hover {
+    transform: translateY(-10px);
+}
+.stars {
+    color: #db9122;
+    margin-bottom: 15px;
+}
+.musteri-container .box p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+.musteri-container .box h3 {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 1.2rem;
+}
+.profilresmi {
+    width: 80px; 
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.profilresmi img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.footer {
+    background-color: #ffffff;
+    width: 100%;
+    padding: 60px 0 20px 0;
+    border-top: 1px solid #eeeeee;
+    margin-top: 50px;
+    display: block;
+}
+.footer-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 5%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    align-items: flex-start;
+}
+.footer-box {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+.footer-box h3 {
+    font-size: 15px;
+    font-weight: 800;
+    color: #333;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.footer-box ul {
+    list-style: none; 
+    padding: 0;
+    margin: 0;
+}
+.footer-box ul li {
+    margin-bottom: 12px;
+}
+.footer-box p, 
+.footer-box ul li a, 
+.contact-item {
+    font-size: 14px;
+    color: #666;
+    text-decoration: none;
+    line-height: 1.5;
+    display: flex;
+    align-items: center;
+    transition: 0.3s;
+}
+.footer-box ul li a:hover {
+    color: #b16a14;
+}
+.contact-item i {
+    font-size: 18px;
+    margin-right: 12px;
+    color: #333;
+    min-width: 20px;
+}
+.social-links {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+.social-links a {
+    width: 36px;
+    height: 36px;
+    background: #f5f5f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    color: #333;
+    font-size: 18px;
+}
+.social-links a:hover {
+    background: #804e11;
+    color: white;
+}
+.footer::after {
+    content: "© 2026 İstanbul Kahvecisi. Tüm Hakları Saklıdır.";
+    display: block;
+    text-align: center;
+    font-size: 12px;
+    color: #999;
+    padding-top: 40px;
+    border-top: 1px solid #f5f5f5;
+    margin-top: 40px;
+}
+/* Sepet Paneli Tasarımı */
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -100%; /* Gizli başlar */
+    width: 350px;
+    height: 100%;
+    background: #fff;
+    box-shadow: -5px 0 20px rgba(0,0,0,0.2);
+    z-index: 9999;
+    transition: 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    color: #333;
+}
+.cart-sidebar.active { right: 0; }
+
+.cart-header {
+    padding: 20px;
+    background: #804e11;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding: 15px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 10px;
+}
+
+.item-info h4 { font-size: 14px; margin-bottom: 4px; }
+.item-info p { color: #b16a14; font-weight: bold; font-size: 13px; }
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.minus-btn {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    width: 25px;
+    height: 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+.cart-footer {
+    padding: 20px;
+    border-top: 2px solid #eee;
+    background: #fdfaf5;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 15px;
+    color: #804e11;
+}
+
+.checkout-btn {
+    width: 100%;
+    background: #27ae60 !important; /* Yeşil ödeme butonu */
+    padding: 15px !important;
+    border: none;
+}
+
+/* Mobilde sepet genişliği */
+@media (max-width: 400px) {
+    .cart-sidebar { width: 100%; }
+}

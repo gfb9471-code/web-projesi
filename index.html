@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>İstanbul kahvecisi</title>
+    <link rel="stylesheet" href="sytle.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/boxicons/2.1.0/css/boxicons.min.css"
+      integrity="sha512-pVCM5+SN2+qwj36KonHToF2p1oIvoU3bsqxphdOIWMYmgr4ZqD3t5DjKvvetKhXGc/ZG5REYTT6ltKfExEei/Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"/>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">
+          <img src="logo.png" alt=""/>
+        </div>
+        <ul id="navMenu">
+            <i class='bx bx-x closeIcon' id="closeMenu" ></i>
+          <li><a href="#" class="cf" id="anasayfa">Anasayfamız</a></li>
+          <li><a href="#about" class="cf" >Hakkımızda</a></li>
+          <li><a href="#urunler" class="cf">Ürünler</a></li>
+          <li><a href="#musteri" class="musterilerimiz" class="cf">Müşterlerimiz</a></li>
+        </ul>
+<div class="icons">
+    <button id="cartOpen" style="padding: 8px 15px; font-size: 14px;">
+        Sepetim (<span id="cart-count">0</span>)
+    </button>
+    <i class='bx bx-menu menuIcon' id="openMenu"></i>
+</div>
+
+<div id="cart-sidebar" class="cart-sidebar">
+    <div class="cart-header">
+        <h3>Alışveriş Sepeti</h3>
+        <i class='bx bx-x' id="cartClose" style="cursor:pointer; font-size: 28px;"></i>
+    </div>
+    <div id="cart-items" class="cart-items">
+        </div>
+    <div class="cart-footer">
+        <div class="total-row">
+            <span>Toplam Tutar:</span>
+            <span id="cart-total">0,00 TL</span>
+        </div>
+        <button id="checkout-btn" class="checkout-btn">ÖDEMEYİ TAMAMLA</button>
+    </div>
+</div>
+    </nav>
+      <main>
+        <div class="left-section">
+          <h1>Güne Kahveyle Başla</h1>
+          <p>
+            Enerjini yükselt, modunu yakala. Özenle seçilmiş kahve çekirdeklerimiz ve 
+            taptaze kavrumumuzla her 
+            yudumda güne daha güçlü başla. İster yoğun bir güne hazırlanıyor ol, 
+            ister keyifli bir mola veriyor ol; kahven her zaman yanında. Şimdi fincanını doldur, 
+            anın tadını çıkar ve gününü lezzetle başlat.
+          </p>
+        </div>
+        <div class="right-section">
+          <img src="anasayfadaki resim.png" alt="" />
+        </div>
+      </main>
+    </header>
+<section class="about">
+      <div class="about-img">
+        <img src="hakkımızda resim.jpg" alt="">
+      </div>
+      <div class="about-text">
+            <h2 id="about">Kahvelerimizi özel kılan nedir?</h2>
+        <p>Her fincan kahve, yalnızca bir içecek değil; bir deneyim, bir ritüel ve bazen de küçük bir kaçıştır.
+          Peki, kahvelerimizi özel kılan şey tam olarak nedir?
+        Öncelikle, tanelerimizde başlar bu fark. En kaliteli çiftliklerden özenle seçilen kahve çekirdekleri,
+         olgunluk ve aromalarıyla öne çıkar. Her bir tanenin kavrulma süreci, uzmanlarımızın elinde bir sanat <br><br>
+         eserine dönüşür; hafif ve narin tatlardan, yoğun ve dolgun aromalara kadar, her damak zevkine hitap eden eşsiz bir lezzet yaratılır.
+        Bir diğer fark, kahvenin hazırlandığı özenli yöntemlerde gizlidir. İster filtre kahve, ister espresso,
+         ister Türk kahvesi olsun; her yöntemin kendi karakteri ve ritmi vardır. Bizim kahvelerimiz, bu ritme 
+         saygı göstererek, en doğru demleme teknikleriyle hazırlanır ve her fincanda mükemmel dengeyi yakalar. <br><br>
+        Ve elbette, kahve sadece tatla değil, hissiyatla da özel olur. Sıcak bir fincan kahve, sabahları güne başlarken, 
+        dostlarla sohbet ederken veya yalnız bir anın keyfini çıkarırken ruhu besler. Bizim kahvelerimiz, her yudumda bu duyguyu yaşatacak şekilde tasarlanır. <br><br>
+       </p>
+        </div>
+    </section>
+  <section class="urunler" id="urunler">
+  <div class="urunbaslik">
+    <h2>Popüler Ürünlerimiz</h2>
+  </div>
+  <div class="urunlercontainer" >
+    <div class="box">
+      <img src="türk kahvesi resim.jpg" alt="Türk Kahvesi">
+      <h3>Türk Kahvesi</h3>
+      <div class="urunparasi">
+        <span>99,99 TL</span>
+        <a href="#">Sepete Ekle</a>
+      </div>
+    </div>
+
+    <div class="box">
+      <img src="esspresso.jpg" alt="Espresso">
+      <h3>Espresso</h3>
+      <div class="urunparasi">
+        <span>250,00 TL</span>
+        <a href="#">Sepete Ekle</a>
+      </div>
+    </div>
+
+    <div class="box">
+      <img src="klasik kahve.jpg" alt="Filtre Kahve">
+      <h3>Filtre Kahve</h3>
+      <div class="urunparasi">
+        <span>250,00 TL</span>
+        <a href="#">Sepete Ekle</a>
+      </div>
+    </div>
+
+    <div class="box">
+      <img src="latte resim.jpg" alt="Latte">
+      <h3>Latte</h3>
+      <div class="urunparasi">
+        <span>400,00 TL</span>
+        <a href="#">Sepete Ekle</a>
+      </div>
+    </div>
+
+    <div class="box">
+      <img src="2'1 resim.jpg" alt="Nescafe 2in1">
+      <h3>Nescafe 3'si 1 Arada</h3>
+      <div class="urunparasi">
+        <span>120,00 TL</span>
+        <a href="#">Sepete Ekle</a>
+      </div>
+    </div>
+
+    <div class="box">
+      <img src="3'1 ara resim.jpg" alt="Nescafe 3in1">
+      <h3>Nescafe 2'ü 1 Arada</h3>
+      <div class="urunparasi">
+        <span>220,00 TL</span>
+        <a href="#">Sepete Ekle</a>
+      </div>
+    </div>
+
+    <div class="box">
+      <img src="cappicino.jpg" alt="Cappuccino">
+      <h3>Cappuccino</h3>
+      <div class="urunparasi">
+        <span>400,00 TL</span>
+        <a href="#">Sepete Ekle</a>
+      </div>
+    </div>
+    <div class="box">
+      <img src="mocha.jpg" alt="Mocha">
+      <h3>Mocha</h3>
+      <div class="urunparasi">
+        <span>500,00 TL</span>
+        <a href="#">Sepete Ekle</a>
+      </div>
+    </div>
+    <div class="box">
+      <img src="Macchiato.jpg" alt="Mocha">
+      <h3>Macchiato</h3>
+      <div class="urunparasi">
+        <span>550,00 TL</span>
+        <a href="#">Sepete Ekle</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="musteri" id="musteri">
+  <div class="musteri-title">
+    <h2>MÜŞTERİLERİMİZ</h2>
+  </div>
+  <div class="musteri-container">
+    <div class="box">
+      <div class="stars">
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+      </div>
+      <p>Çok kahve içen insan olmamama rağmen kahvelerine çok sevdim herkese tavsiye edeceğim içmeyen kalmasın</p>
+      <h3>Sare Şahin</h3>
+      <div class="profilresmi">
+        <img src="sare hocam.jpg" alt="Sare Hocam">
+      </div>
+    </div>
+    <div class="box">
+      <div class="stars">
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+      </div>
+      <p>Hem gençelere hem bizim yetişkinlere uyumlu güzel bir kahveci tadı zaten her içtiğimde hayran kalıyorum müthiş boykota uyanlar için çok iyi mekan herkese tavsiye ederim</p>
+      <h3>Hasan Özcan Keskin</h3>
+      <div class="profilresmi">
+        <img src="hasan hocam.jpg" alt="Hasan Hocam">
+      </div>
+    </div>
+    <div class="box">
+      <div class="stars">
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+      </div>
+      <p>Bu kahvecinin kahvelerini denediğimden beri buranın müdavini oldum herkese tavsiye ederim</p>
+      <h3>Alev Arslan Yeşitepe</h3>
+      <div class="profilresmi">
+        <img src="alev arslan hocam.jpg" alt="Alev Arslan">
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+    <div class="footer-container">
+        
+        <div class="footer-box">
+            <h3>İSTANBUL KAHVECİSİ</h3>
+            <p>En taze çekirdeklerle hazırlanan lezzetler her yudumda yanınızda.</p>
+            <div class="social-links">
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+                <a href="#"><i class='bx bxl-twitter'></i></a>
+                <a href="#"><i class='bx bxl-tiktok'></i></a>
+            </div>
+        </div>
+
+        <div class="footer-box">
+            <h3>DESTEK</h3>
+            <ul>
+                <li><a href="#">Ürünler</a></li>
+                <li><a href="#">Yardım & Destek</a></li>
+                <li><a href="#">İade Politikası</a></li>
+                <li><a href="#">Kullanım Şartları</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h3>BAĞLANTILAR</h3>
+            <ul>
+                <li><a href="#">Hakkımızda</a></li>
+                <li><a href="#">Kariyer</a></li>
+                <li><a href="#">Blog Yazıları</a></li>
+                <li><a href="#">Şubelerimiz</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h3>İLETİŞİM</h3>
+            <div class="contact-item"><i class='bx bxs-map'></i> İstanbul, Türkiye</div>
+            <div class="contact-item"><i class='bx bxs-phone'></i> +90 551 076 62 28 </div>
+            <div class="contact-item"><i class='bx bxs-envelope'></i> İstanbulkahvecisi@gmail.com</div>
+        </div>
+
+    </div>
+</footer>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        let openMenu = document.getElementById('openMenu');
+        let closeMenu = document.getElementById('closeMenu');
+        let navMenu = document.getElementById('navMenu');
+
+        openMenu.addEventListener("click", () => {
+            navMenu.style.right = "0";
+        })
+
+        closeMenu.addEventListener("click", () => {
+            navMenu.style.right = "-200px";
+        })
+        
+    })
+    document.addEventListener("DOMContentLoaded", () => {
+    // Mevcut Menü Kodları
+    let openMenu = document.getElementById('openMenu');
+    let closeMenu = document.getElementById('closeMenu');
+    let navMenu = document.getElementById('navMenu');
+
+    openMenu.addEventListener("click", () => { navMenu.style.right = "0"; });
+    closeMenu.addEventListener("click", () => { navMenu.style.right = "-200px"; });
+    let cart = [];
+    const cartSidebar = document.getElementById('cart-sidebar');
+    const cartOpenBtn = document.getElementById('cartOpen');
+    const cartCloseBtn = document.getElementById('cartClose');
+    const cartItemsContainer = document.getElementById('cart-items');
+    const cartTotalElement = document.getElementById('cart-total');
+    const cartCountElement = document.getElementById('cart-count');
+    const checkoutBtn = document.getElementById('checkout-btn');
+    cartOpenBtn.addEventListener('click', () => cartSidebar.classList.add('active'));
+    cartCloseBtn.addEventListener('click', () => cartSidebar.classList.remove('active'));
+    const addButtons = document.querySelectorAll('.urunparasi a');
+    addButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            const box = e.target.closest('.box');
+            const name = box.querySelector('h3').innerText;
+            const price = parseFloat(box.querySelector('.urunparasi span').innerText.replace(' TL', '').replace(',', '.'));
+            
+            addToCart(name, price);
+        });
+    });
+
+    function addToCart(name, price) {
+        const existingItem = cart.find(item => item.name === name);
+        if (existingItem) {
+            existingItem.quantity += 1;
+        } else {
+            cart.push({ name, price, quantity: 1 });
+        }
+        updateUI();
+    }
+
+    function updateUI() {
+        cartItemsContainer.innerHTML = '';
+        let total = 0;
+        let count = 0;
+
+        cart.forEach((item, index) => {
+            total += item.price * item.quantity;
+            count += item.quantity;
+
+            cartItemsContainer.innerHTML += `
+                <div class="cart-item">
+                    <div class="item-info">
+                        <h4>${item.name}</h4>
+                        <p>${item.quantity}x - ${(item.price * item.quantity).toFixed(2)} TL</p>
+                    </div>
+                    <div class="quantity-controls">
+                        <button class="minus-btn" onclick="removeItem(${index})"><i class='bx bx-minus'></i></button>
+                    </div>
+                </div>
+            `;
+        });
+
+        cartTotalElement.innerText = total.toFixed(2).replace('.', ',') + " TL";
+        cartCountElement.innerText = count;
+    }
+
+    // Ürün Azaltma/Çıkarma
+    window.removeItem = (index) => {
+        if (cart[index].quantity > 1) {
+            cart[index].quantity -= 1;
+        } else {
+            cart.splice(index, 1);
+        }
+        updateUI();
+    };
+
+    // Ödeme Butonu
+    checkoutBtn.addEventListener('click', () => {
+        if (cart.length > 0) {
+            alert("Ödeme başarıyla yapıldı! İstanbul Kahvecisi'ni tercih ettiğiniz için teşekkürler.");
+            cart = [];
+            updateUI();
+            cartSidebar.classList.remove('active');
+        } else {
+            alert("Sepetiniz boş!");
+        }
+    });
+});
+  </script>
+  </body>
+</html>
